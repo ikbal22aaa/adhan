@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.SalahAwkat" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald</item>
+        <item name="colorPrimaryDark">@color/emerald_dark</item>
+        <item name="colorAccent">@color/gold</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_header</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Settings screen with action bar -->
+    <style name="Theme.SalahAwkat.Settings" parent="Theme.MaterialComponents.DayNight">
+        <item name="colorPrimary">@color/emerald_dark</item>
+        <item name="colorPrimaryDark">@color/bg_header</item>
+        <item name="colorAccent">@color/gold</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_header</item>
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+</resources>

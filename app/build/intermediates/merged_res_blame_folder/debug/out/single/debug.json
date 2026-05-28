@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_ic_mosque.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\ic_mosque.xml"
+    },
+    {
+        "merged": "com.salah.awkat.app-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.salah.awkat.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_bg_card_normal.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\bg_card_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\raw_adhan.mp3.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\raw\\adhan.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\layout_activity_adhan.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\layout\\activity_adhan.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_bg_countdown.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\bg_countdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_bg_header.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\bg_header.xml"
+    },
+    {
+        "merged": "com.salah.awkat.app-merged_res-29:/layout_item_medication.xml.flat",
+        "source": "com.salah.awkat.app-main-31:/layout/item_medication.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_ic_asr.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\ic_asr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_bg_card_active.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\bg_card_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_ic_isha.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\ic_isha.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_ic_dhuhr.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\ic_dhuhr.xml"
+    },
+    {
+        "merged": "com.salah.awkat.app-merged_res-29:/layout_dialog_add_medication.xml.flat",
+        "source": "com.salah.awkat.app-main-31:/layout/dialog_add_medication.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_ic_fajr.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\ic_fajr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\drawable_ic_maghrib.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\drawable\\ic_maghrib.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\layout_item_prayer.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\layout\\item_prayer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.salah.awkat.app-merged_res-29:/layout_activity_med_manager.xml.flat",
+        "source": "com.salah.awkat.app-main-31:/layout/activity_med_manager.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\layout_activity_medication.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\layout\\activity_medication.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-merged_res-29:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Ikbal Salah Eddine N\\.gradle\\daemon\\8.6\\com.salah.awkat.app-main-31:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    }
+]

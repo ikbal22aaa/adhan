@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Maghrib (sunset) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <path android:fillColor="#FF6B35"
+        android:pathData="M2,22 Q20,10 38,22 L38,25 Q20,13 2,25 Z" />
+    <path android:fillColor="#FF6B35" android:pathData="M20,15 a7,7 0 1,1 0,14 a7,7 0 1,1 0,-14 z" />
+    <path android:fillColor="#0D1B2A" android:pathData="M0,24 L40,24 L40,40 L0,40 Z" />
+    <path android:strokeColor="#FFB347" android:strokeWidth="1.5"
+        android:pathData="M0,26 Q20,22 40,26" />
+</vector>

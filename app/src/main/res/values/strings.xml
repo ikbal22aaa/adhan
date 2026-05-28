@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مواقيت الصلاة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="city">اختر المدينة</string>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_pre_sunrise">تنبيه قبل الشروق (30 د)</string>
+    <string name="next_prayer">الوقت المتبقي</string>
+    <string name="save">حفظ الإعدادات</string>
+    <string name="notifications_title">تنبيهات الأذان</string>
+    <string name="settings_saved">تم حفظ الإعدادات ✓</string>
+    <string name="notification_title">وقت الصلاة 🕌</string>
+</resources>
